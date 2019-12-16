@@ -1,0 +1,1 @@
+Versió del paint
