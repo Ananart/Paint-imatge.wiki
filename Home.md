@@ -1,1 +1,1 @@
-Welcome to the Paint-imatge wiki!
+Paint mandala
